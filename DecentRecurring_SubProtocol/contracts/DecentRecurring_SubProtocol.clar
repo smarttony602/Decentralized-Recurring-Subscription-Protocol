@@ -288,7 +288,6 @@
         (ok balance)
     )
 )
-
 ;; Deactivate a plan (merchant only)
 (define-public (deactivate-plan (plan-id uint))
     (let (
