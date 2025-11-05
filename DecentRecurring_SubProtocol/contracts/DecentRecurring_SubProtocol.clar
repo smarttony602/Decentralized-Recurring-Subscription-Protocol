@@ -178,7 +178,6 @@
         )
     )
 )
-
 ;; Process a recurring payment (can be called by anyone)
 (define-public (process-payment (subscriber principal) (plan-id uint))
     (let (
