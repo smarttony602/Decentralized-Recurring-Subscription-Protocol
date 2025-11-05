@@ -47,7 +47,6 @@
         merchant: principal
     }
 )
-
 ;; Merchant balances (pending withdrawals)
 (define-map merchant-balances
     { merchant: principal }
