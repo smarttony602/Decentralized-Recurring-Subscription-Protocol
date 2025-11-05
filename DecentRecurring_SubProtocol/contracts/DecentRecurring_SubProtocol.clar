@@ -218,7 +218,6 @@
         )
     )
 )
-
 ;; Unsubscribe from a plan
 (define-public (unsubscribe (plan-id uint))
     (let (
