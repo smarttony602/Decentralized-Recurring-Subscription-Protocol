@@ -233,7 +233,6 @@
         (ok true)
     )
 )
-
 ;; Reactivate a subscription (requires payment)
 (define-public (reactivate-subscription (plan-id uint))
     (let (
