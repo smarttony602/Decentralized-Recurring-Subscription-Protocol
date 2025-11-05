@@ -269,7 +269,6 @@
         )
     )
 )
-
 ;; Merchant withdraws their balance
 (define-public (withdraw-merchant-balance)
     (let (
