@@ -136,7 +136,6 @@
         (ok plan-id)
     )
 )
-
 ;; Subscribe to a plan
 (define-public (subscribe (plan-id uint))
     (let (
