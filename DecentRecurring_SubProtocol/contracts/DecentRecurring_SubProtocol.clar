@@ -111,7 +111,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new subscription plan
 (define-public (create-plan (name (string-ascii 50)) (amount uint) (interval uint))
     (let (
